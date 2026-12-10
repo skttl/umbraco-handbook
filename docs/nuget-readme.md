@@ -10,7 +10,7 @@ Handbook adds a native read-only section with a navigation tree. You write the d
 dotnet add package Umbraco.Community.Handbook --version 19.0.0
 ```
 
-Use 17.x for Umbraco 17, 18.x for Umbraco 18, or 19.x for Umbraco 19. The v19 release candidate requires Umbraco 19 RC1 or newer and .NET 11. Configure one directory in appsettings.json:
+Use 17.x for Umbraco 17, 18.x for Umbraco 18, or 19.x for Umbraco 19. Handbook 19.0.0 requires Umbraco 19.0.0 or newer within the 19.x release line and .NET 11. Configure one directory in appsettings.json:
 
 ```json
 {
