@@ -37,7 +37,7 @@ jobs:
             range='[18.0.0,19.0.0)'
           else
             branch='main'
-            range='[19.0.0-rc1,20.0.0)'
+            range='[19.0.0,20.0.0)'
           fi
           git merge-base --is-ancestor "$GITHUB_SHA" "refs/remotes/origin/$branch" || {
             echo "Tag commit is not on $branch" >&2

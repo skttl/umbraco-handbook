@@ -1,6 +1,6 @@
 {
   "name": "umbraco-community-handbook",
-  "version": "19.0.0-beta01",
+  "version": "19.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@hey-api/openapi-ts": "^0.99.0",
-    "@umbraco-cms/backoffice": "19.0.0-rc1",
+    "@umbraco-cms/backoffice": "19.0.0",
     "@umbraco-ui/uui": "2.2.0",
     "jsdom": "^27.0.0",
     "lit": "^3.3.1",
